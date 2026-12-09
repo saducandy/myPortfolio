@@ -15,11 +15,23 @@ const DATA = {
     ["Enterprise Business Applications", ["Related Party System supporting regulatory requirements.","IT and HR support applications.","Compliance ticketing system.","Invoice and receipt management system.","MIS file management solution."]],
     ["Corporate Web Development", ["Contributed to the development of corporate websites.","Worked on frontend and backend implementation.","Developed digital content and marketing materials.","Supported website maintenance and improvements."]]
   ],
+  career: [
+    { role:"Application Officer", co:"Wegagen Capital Investment Bank S.C.", when:"April 2025 — Present", logo:"assets/logo-wegagen-capital.png", cur:true,
+      pts:["Developing and supporting digital solutions, corporate web platforms and business applications within investment banking."] },
+    { role:"Software Engineer", co:"Wegagen Bank", when:"March 2023 — April 2025", logo:"assets/logo-wegagen-bank.jpg",
+      pts:["Software development in banking and financial technology: middleware, integrations and enterprise applications.","Backend and management work on the bank's website."] },
+    { role:"Assistant Lecturer", co:"Dire Dawa University", when:"March 2021 — March 2023", logo:"assets/logo-ddu.jpg",
+      pts:["Taught and supported students in the university's academic programs, building a strong foundation in software and problem solving."] }
+  ],
   projects: [
     { n:"01", title:"Wegagen Capital Corporate Website", cat:"Corporate Website", kind:"Professional project", status:["Live","live"],
       desc:"A corporate digital platform developed to establish and communicate the company's identity, services, and investment opportunities.",
       did:["Frontend and backend development.","Corporate information architecture.","Website interface implementation.","Digital marketing graphics and social media materials."],
       tech:["Web technologies","Frontend","Backend"], link:["Visit live website ↗","https://wegagencapital.com.et"] },
+    { n:"02", title:"Wegagen Bank Website — Backend & Management", cat:"Corporate Website", kind:"Professional project", status:["Live","live"],
+      desc:"Backend and content-management capabilities behind the Wegagen Bank public website.",
+      did:["Backend development.","Website management and administration features."],
+      tech:["Backend","CMS / Management"], link:["Visit live website ↗","https://wegagen.com/"] },
     { n:"02", title:"Banking Middleware & Digital Integrations", cat:"FinTech", kind:"Professional project", status:["Confidential case study","conf"],
       desc:"Backend middleware and integration solutions supporting digital banking services and communication between financial systems.",
       did:["Spring Boot middleware development.","API integration.","Backend service implementation.","Support for Efoyta and E-Birr integration projects."],
@@ -66,6 +78,7 @@ const DATA = {
   email: "adoniasandarge@gmail.com"
 };
 
+DATA.projects.forEach((p, i) => p.n = String(i + 1).padStart(2, "0"));
 /* ============================ ENGINE ============================ */
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const li = a => a.map(x => `<li>${x}</li>`).join("");
@@ -73,6 +86,10 @@ $("#year").textContent = new Date().getFullYear();
 
 $("#expertiseGrid").innerHTML = Object.entries(DATA.expertise).map(([g, l]) =>
   `<div class="card reveal"><h3>${g}</h3><div class="pills">${l.map(t => `<span>${t}</span>`).join("")}</div></div>`).join("");
+$("#timeline").innerHTML = DATA.career.map(c => `
+  <div class="tl reveal"><div class="logo-box"><img src="${c.logo}" alt="${c.co} logo" loading="lazy"></div>
+  <div class="card"><div class="when mono">${c.when}${c.cur ? ' <span class="status live">Current</span>' : ""}</div>
+  <h3>${c.role}</h3><p class="co">${c.co}</p><ul class="dot">${li(c.pts)}</ul></div></div>`).join("");
 $("#jobGrid").innerHTML = DATA.job.map(([h, l]) => `<div class="card"><h3>${h}</h3><ul class="dot">${li(l)}</ul></div>`).join("");
 $("#serviceGrid").innerHTML = DATA.services.map(([i, h, d]) => `<div class="card reveal"><div class="ico">${i}</div><h3>${h}</h3><p>${d}</p></div>`).join("");
 $("#steps").innerHTML = DATA.steps.map(([h, d]) => `<li class="reveal"><b>${h}</b><span>${d}</span></li>`).join("");
@@ -86,7 +103,7 @@ $("#projectGrid").innerHTML = DATA.projects.map(p => `
     <div class="pbody">
       <div class="meta"><span class="cat">${p.cat} · ${p.kind}</span><span class="status ${p.status[1]}">${p.status[0]}</span></div>
       <h3>${p.title}</h3><p>${p.desc}</p>
-      <h4>${p.n === "07" ? "Planned functionality" : "My contributions"}</h4><ul class="dot">${li(p.did)}</ul>
+      <h4>${p.title.startsWith("Let") ? "Planned functionality" : "My contributions"}</h4><ul class="dot">${li(p.did)}</ul>
       ${p.warn ? `<p class="warn">${p.warn}</p>` : ""}
       <div class="tags">${p.tech.map(t => `<span>${t}</span>`).join("")}</div>
       ${p.link ? `<a class="plink" href="${p.link[1]}" target="_blank" rel="noopener">${p.link[0]}</a>` : ""}

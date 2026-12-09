@@ -170,3 +170,14 @@ kbd{border:1px solid rgba(255,255,255,.25);border-radius:5px;padding:1px 6px}
 
 .hero-side{position:relative}.hero-photo{position:absolute;right:-14px;bottom:-46px;width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);box-shadow:0 14px 34px rgba(0,0,0,.5);animation:float 6s ease-in-out infinite reverse}
 @media(max-width:860px){.hero-photo{display:none}}
+
+.timeline{display:grid;gap:22px;position:relative}
+.tl{display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:start}
+.logo-box{width:84px;height:84px;border-radius:18px;overflow:hidden;border:1px solid var(--border);box-shadow:0 10px 24px -12px rgba(16,24,40,.4);background:#fff}
+.logo-box img{width:100%;height:100%;object-fit:cover}
+.tl .card h3{color:var(--navy);font-size:1.25rem;margin:4px 0 0}
+.tl .co{color:var(--blue)!important;font-weight:600;margin-bottom:10px!important}
+.when{font-size:.8rem;color:#9a7420;display:flex;gap:10px;align-items:center}
+.sub{margin:56px 0 22px;color:var(--navy);font-size:1.3rem}
+.timeline .tl:not(:last-child) .logo-box{position:relative}
+@media(max-width:600px){.tl{grid-template-columns:56px 1fr;gap:14px}.logo-box{width:56px;height:56px;border-radius:12px}}
