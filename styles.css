@@ -83,8 +83,8 @@ pre{font-size:.8rem;line-height:1.75;white-space:pre-wrap;color:#e2e8f0}
 .pills{display:flex;flex-wrap:wrap;gap:8px}
 .pills span{padding:5px 13px;border-radius:99px;background:#eff4ff;color:var(--blue);font-size:.84rem;border:1px solid #dbe6ff;transition:.25s}
 .pills span:hover{background:var(--blue);color:#fff}
-.card ul.dot li{padding-left:18px;position:relative;font-size:.93rem;color:var(--muted);margin-bottom:5px}
-.card ul.dot li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+ul.dot li{padding-left:18px;position:relative;font-size:.93rem;color:var(--muted);margin-bottom:5px}
+ul.dot li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--gold)}
 .ico{font-size:1.8rem;margin-bottom:10px}
 
 .job{padding:34px}.job-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}
@@ -181,3 +181,9 @@ kbd{border:1px solid rgba(255,255,255,.25);border-radius:5px;padding:1px 6px}
 .sub{margin:56px 0 22px;color:var(--navy);font-size:1.3rem}
 .timeline .tl:not(:last-child) .logo-box{position:relative}
 @media(max-width:600px){.tl{grid-template-columns:56px 1fr;gap:14px}.logo-box{width:56px;height:56px;border-radius:12px}}
+
+.private{display:flex;align-items:center;gap:28px;flex-wrap:wrap;margin-top:48px;padding:30px 34px;border-radius:20px;background:linear-gradient(120deg,var(--navy),var(--navy2));border:1px solid rgba(214,168,79,.4);color:#e2e8f0}
+.private .big-n{font:700 4rem/1 'Space Grotesk';color:var(--gold)}
+.private div:nth-child(2){flex:1;min-width:240px}
+.private h3{color:#fff;font-size:1.3rem}
+.private p{color:#94a3b8!important;margin:6px 0 0!important}
