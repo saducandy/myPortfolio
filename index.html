@@ -3,110 +3,197 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio — Full-Stack Developer</title>
-<meta name="description" content="Portfolio of a professional full-stack software developer.">
+<title>Adonias Andarge — Full-Stack Software Developer</title>
+<meta name="description" content="Adonias Andarge — Full-Stack Software Developer. React.js, Spring Boot and digital solutions for businesses and remote teams. Based in Ethiopia.">
+<meta name="theme-color" content="#101828">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div class="progress" id="progress"></div>
-<canvas id="bg" aria-hidden="true"></canvas>
-<div class="cursor-glow" id="glow" aria-hidden="true"></div>
 
 <header class="nav" id="nav">
-  <a href="#home" class="logo" id="logo">&lt;<span data-bind="initials">YN</span>/&gt;</a>
+  <a href="#home" class="logo" id="logo">Adonias<span>.</span></a>
   <nav>
     <ul id="navLinks">
       <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
+      <li><a href="#expertise">Expertise</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact" class="hire">Hire Me</a></li>
     </ul>
   </nav>
-  <button class="theme" id="theme" aria-label="Toggle theme">◐</button>
   <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
 </header>
 
 <main>
-<section id="home" class="hero">
-  <div class="hero-inner">
-    <p class="eyebrow mono">// hello, world</p>
-    <h1>I'm <span class="grad" data-bind="name">Your Name</span>.</h1>
-    <h2 class="typing"><span id="typed"></span><span class="caret"></span></h2>
-    <p class="lead" data-bind="tagline"></p>
-    <div class="cta">
-      <a href="#projects" class="btn primary magnetic">View my work</a>
-      <a href="#contact" class="btn ghost magnetic">Let's talk</a>
+<!-- HERO -->
+<section id="home" class="hero dark">
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="glow" id="glow" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="badge"><i></i> Available for freelance &amp; remote work</p>
+      <h1>Adonias <span class="grad">Andarge</span></h1>
+      <h2 class="typing"><span id="typed"></span><span class="caret"></span></h2>
+      <p class="tagline">Building Digital Solutions That Make a Difference.</p>
+      <p class="lead">Full-Stack Software Developer building modern web applications, scalable backend systems and business-oriented digital solutions. <b>React.js · Spring Boot · Full-Stack Development.</b></p>
+      <div class="cta">
+        <a href="#contact" class="btn primary magnetic">Hire Me</a>
+        <a href="#projects" class="btn ghost magnetic">View Projects</a>
+        <a href="https://github.com/saducandy" target="_blank" rel="noopener" class="btn ghost magnetic">GitHub ↗</a>
+      </div>
+      <p class="loc mono">📍 Ethiopia · Open to freelance, remote &amp; collaboration</p>
     </div>
-    <div class="socials" id="heroSocials"></div>
-  </div>
-  <div class="hero-visual" aria-hidden="true">
-    <div class="code-card tilt">
+    <div class="code-card tilt" aria-hidden="true">
       <div class="dots"><i></i><i></i><i></i></div>
-<pre class="mono" id="codeBlock"></pre>
+<pre class="mono"><span class="k">const</span> <span class="f">adonias</span> = {
+  role: <span class="s">"Full-Stack Developer"</span>,
+  frontend: [<span class="s">"React"</span>, <span class="s">"Next.js"</span>, <span class="s">"TypeScript"</span>],
+  backend: [<span class="s">"Spring Boot"</span>, <span class="s">"Node.js"</span>],
+  data: [<span class="s">"PostgreSQL"</span>, <span class="s">"Prisma"</span>],
+  industry: <span class="s">"Banking &amp; FinTech"</span>,
+  based: <span class="s">"Ethiopia"</span>,
+  <span class="f">available</span>: <span class="k">true</span>
+};</pre>
     </div>
   </div>
   <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
 </section>
 
+<!-- ABOUT -->
 <section id="about" class="section">
-  <h2 class="title reveal"><span class="mono num">01.</span> About me</h2>
-  <div class="about-grid">
+  <div class="wrap about-grid">
     <div class="reveal">
-      <p data-bind="about1"></p>
-      <p data-bind="about2"></p>
-      <div class="stats" id="stats"></div>
+      <p class="kicker mono">01 — About me</p>
+      <h2 class="title">More Than Just Writing Code</h2>
+      <p>I believe technology should solve real problems, simplify complex processes, and create opportunities.</p>
+      <p>My professional journey has given me experience working on banking applications, corporate websites, business management systems, API integrations, and internal enterprise solutions.</p>
+      <p>I enjoy working across the entire software development lifecycle — from understanding business requirements and designing user interfaces to developing backend services, managing databases, integrating APIs, and deploying applications.</p>
+      <p>I am particularly interested in building scalable digital products that combine excellent user experiences with dependable backend architecture. My approach combines technical thinking, practical problem-solving, continuous learning, and attention to detail.</p>
     </div>
-    <div class="reveal avatar-wrap">
-      <div class="avatar tilt"><span data-bind="initials">YN</span></div>
+    <div class="reveal">
+      <div class="card intro tilt">
+        <div class="avatar">AA</div>
+        <h3>Adonias Andarge</h3>
+        <p class="muted">Full-Stack Software Developer</p>
+        <ul class="facts">
+          <li><span>Specialties</span>React.js · Spring Boot</li>
+          <li><span>Industry</span>Banking &amp; Financial Services</li>
+          <li><span>Location</span>Ethiopia</li>
+          <li><span>Status</span><b class="ok">● Open to opportunities</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="intro-line reveal">I am a Full-Stack Software Developer passionate about building modern web applications, scalable backend systems, corporate websites, and business-oriented digital solutions. With professional experience in banking, I understand the importance of <b>security, reliability, integration, and performance</b> in business-critical applications.</p>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<section id="expertise" class="section alt">
+  <div class="wrap">
+    <p class="kicker mono reveal">02 — Technical expertise</p>
+    <h2 class="title reveal">Tools I Build With</h2>
+    <div class="grid3" id="expertiseGrid"></div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <div class="wrap">
+    <p class="kicker mono reveal">03 — Professional experience</p>
+    <h2 class="title reveal">Banking &amp; Financial Technology</h2>
+    <div class="job card reveal">
+      <div class="job-head">
+        <div>
+          <h3>Wegagen Investment Bank <span class="muted">/ Wegagen Capital Investment Bank S.C.</span></h3>
+          <p class="muted">Software Development · Banking &amp; Financial Technology</p>
+        </div>
+        <span class="chip">Dates: add yours in script.js</span>
+      </div>
+      <p>Professional experience developing and supporting digital solutions within the banking and financial services industry.</p>
+      <div class="grid3" id="jobGrid"></div>
     </div>
   </div>
 </section>
 
-<section id="skills" class="section">
-  <h2 class="title reveal"><span class="mono num">02.</span> Skills &amp; Stack</h2>
-  <div class="skill-grid" id="skillGrid"></div>
-  <div class="marquee reveal" id="marquee"></div>
+<!-- PROJECTS -->
+<section id="projects" class="section alt">
+  <div class="wrap">
+    <p class="kicker mono reveal">04 — Featured projects</p>
+    <h2 class="title reveal">Projects That Solve Real Problems</h2>
+    <div class="filters reveal" id="filters"></div>
+    <div class="project-grid" id="projectGrid"></div>
+    <p class="note reveal">🔒 Banking and internal projects are presented as anonymized case studies. No source code, customer data or confidential screenshots are published.</p>
+  </div>
 </section>
 
-<section id="projects" class="section">
-  <h2 class="title reveal"><span class="mono num">03.</span> Featured projects</h2>
-  <div class="filters reveal" id="filters"></div>
-  <div class="project-grid" id="projectGrid"></div>
+<!-- SERVICES -->
+<section id="services" class="section">
+  <div class="wrap">
+    <p class="kicker mono reveal">05 — What I offer</p>
+    <h2 class="title reveal">Turning Business Ideas Into Digital Solutions</h2>
+    <div class="grid3" id="serviceGrid"></div>
+  </div>
 </section>
 
-<section id="experience" class="section">
-  <h2 class="title reveal"><span class="mono num">04.</span> Experience</h2>
-  <div class="timeline" id="timeline"></div>
+<!-- APPROACH -->
+<section id="approach" class="section alt">
+  <div class="wrap">
+    <p class="kicker mono reveal">06 — How I work</p>
+    <h2 class="title reveal">My Development Approach</h2>
+    <ol class="steps" id="steps"></ol>
+  </div>
 </section>
 
-<section id="contact" class="section contact">
-  <h2 class="title reveal"><span class="mono num">05.</span> Get in touch</h2>
-  <p class="lead reveal center" data-bind="contactText"></p>
-  <form class="form reveal" id="form">
-    <input name="name" placeholder="Your name" required>
-    <input name="email" type="email" placeholder="Your email" required>
-    <textarea name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
-    <button class="btn primary magnetic" type="submit">Send message →</button>
-  </form>
+<!-- CONTACT -->
+<section id="contact" class="section dark contact">
+  <div class="wrap">
+    <p class="kicker mono reveal">07 — Let's work together</p>
+    <h2 class="title reveal">Have an Idea? Let's Build Something Meaningful.</h2>
+    <div class="contact-grid">
+      <div class="reveal">
+        <p class="lead">Whether you are a business looking for a reliable developer, a startup with an exciting idea, or a company seeking a skilled remote developer, I would love to hear from you.</p>
+        <p class="lead">I am open to freelance projects, remote employment opportunities, technical collaborations, and challenging software development projects. Let's transform your ideas into practical digital solutions.</p>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:adoniasandarge@gmail.com">adoniasandarge@gmail.com</a></li>
+          <li><span>Phone</span><a href="tel:+251995037411">+251 995 037 411</a></li>
+          <li><span>Location</span>Ethiopia</li>
+          <li><span>GitHub</span><a href="https://github.com/saducandy" target="_blank" rel="noopener">github.com/saducandy</a></li>
+          <li><span>LinkedIn</span><a href="https://linkedin.com/in/hielav" target="_blank" rel="noopener">linkedin.com/in/hielav</a></li>
+        </ul>
+        <div class="cta">
+          <a href="#form" class="btn primary magnetic">Let's Discuss Your Project</a>
+          <a href="https://linkedin.com/in/hielav" target="_blank" rel="noopener" class="btn ghost magnetic">Connect on LinkedIn</a>
+        </div>
+      </div>
+      <form class="form reveal" id="form">
+        <input name="name" placeholder="Your name" required>
+        <input name="email" type="email" placeholder="Your email" required>
+        <textarea name="message" rows="6" placeholder="Tell me about your project…" required></textarea>
+        <button class="btn primary magnetic" type="submit">Send message →</button>
+      </form>
+    </div>
+  </div>
 </section>
 </main>
 
-<footer class="footer">
-  <p>Designed &amp; built by <span data-bind="name">Your Name</span> · <span id="year"></span></p>
-  <p class="mono small">Press <kbd>Ctrl</kbd>+<kbd>K</kbd> or type <kbd>~</kbd> for a surprise</p>
+<footer class="footer dark">
+  <p>© <span id="year"></span> Adonias Andarge · Full-Stack Software Developer</p>
+  <p class="mono small">Press <kbd>Ctrl</kbd>+<kbd>K</kbd> to jump anywhere</p>
 </footer>
 
 <div class="palette" id="palette" hidden>
   <div class="palette-box">
-    <input id="palInput" placeholder="Jump to… (about, skills, projects, experience, contact, theme)" autocomplete="off">
+    <input id="palInput" placeholder="Jump to…" autocomplete="off">
     <ul id="palList"></ul>
   </div>
 </div>
-
 <script src="script.js"></script>
 </body>
 </html>
