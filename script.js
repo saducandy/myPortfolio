@@ -131,7 +131,7 @@ const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting
 $$(".reveal").forEach(el => io.observe(el));
 
 // Progress + active nav
-const nav = $("#nav"), links = $$("#navLinks a:not(.hire)"), secs = links.map(a => $(a.getAttribute("href")));
+const nav = $("#nav"), links = $$("#navLinks a:not(.hire)").filter(a => a.getAttribute("href").startsWith("#")), secs = links.map(a => $(a.getAttribute("href")));
 addEventListener("scroll", () => {
   const h = document.documentElement;
   $("#progress").style.width = scrollY / (h.scrollHeight - innerHeight) * 100 + "%";
